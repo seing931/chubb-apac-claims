@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChubbApacClaims.Tests/ChubbApacClaims.Tests.csproj" />
+  <Project Path="ChubbApacClaims/ChubbApacClaims.csproj" />
+</Solution>

@@ -1,0 +1,20 @@
+<header class="app-topbar">
+  <span class="brand-mark">CHUBB</span>
+
+  <div class="persona-bar">
+    <span class="persona-label">User persona</span>
+    <a routerLink="/claims" routerLinkActive="active" class="persona-pill">Claimant Portal</a>
+    <a routerLink="/workbench" routerLinkActive="active" class="persona-pill">Staff Workbench</a>
+  </div>
+</header>
+
+<main class="app-container">
+  <h1 class="page-title">APAC Claims Platform (SG · HK · MY · TH · AU · JP)</h1>
+
+  <router-outlet />
+
+  <section class="inspector-card">
+    <h2>Kafka Event Stream Inspector</h2>
+    <!-- Keep your existing event count, topic select, Clear/Collapse buttons, and event list here -->
+  </section>
+</main>

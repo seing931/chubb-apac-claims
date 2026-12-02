@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\GitHub\\Projects\\chubb\\chubb-apac-claims (Fullstack)\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E671FC-E6AE-6121-A416-02DEB20FFD62}|ChubbApacClaims\\ChubbApacClaims.csproj|c:\\users\\hp\\documents\\github\\projects\\chubb\\chubb-apac-claims (fullstack)\\backend\\chubbapacclaims\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6E671FC-E6AE-6121-A416-02DEB20FFD62}|ChubbApacClaims\\ChubbApacClaims.csproj|solutionrelative:chubbapacclaims\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\GitHub\\Projects\\chubb\\chubb-apac-claims (Fullstack)\\backend\\ChubbApacClaims\\appsettings.json",
+              "RelativeDocumentMoniker": "ChubbApacClaims\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Documents\\GitHub\\Projects\\chubb\\chubb-apac-claims (Fullstack)\\backend\\ChubbApacClaims\\appsettings.json",
+              "RelativeToolTip": "ChubbApacClaims\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T09:12:46.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
