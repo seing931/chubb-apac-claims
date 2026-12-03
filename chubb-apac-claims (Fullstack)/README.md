@@ -42,9 +42,9 @@ An enterprise-grade regional insurance claims management platform built for **Ch
 
 ## Repository Structure
 
-### 1. Frontend (`chubb-apac-claims/`)
+### 1. Frontend (`frontend/`)
 ```text
-chubb-apac-claims/
+frontend/
 ├── angular.json                       # Angular CLI & proxy configuration
 ├── proxy.conf.json                    # Dev proxy (/api & /hubs -> :5080)
 └── src/
